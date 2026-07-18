@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "Illuminate your reading journey with a premium reading tracker and visual star constellation of human knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
